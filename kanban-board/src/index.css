@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Background */
+body {
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #d1fae5,   /* light green */
+    #ccfbf1,   /* green + blue mix */
+    #e0f2fe    /* light blue */
+  );
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans",
+    sans-serif;
+}
